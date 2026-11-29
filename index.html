@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kumsal Şeneken - CV & Portfolyo</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <div class="container">
+    <!-- Header / Profil -->
+    <header class="header">
+      <div class="profile-info">
+        <h1 class="name">Kumsal Şeneken</h1>
+        <p class="title">Otonom Sistemler & Robotik Teknikeri</p>
+        <div class="contact-links">
+          <span>📍 Burdur / İzmir</span>
+          <span>📧 kumsal@example.com</span>
+        </div>
+      </div>
+    </header>
+
+    <!-- Özet Bilgi -->
+    <section class="card">
+      <h2>Hakkımda</h2>
+      <p>
+        Endüstriyel robotik, otomasyon sistemleri ve otonom mobil araçlar alanında çalışmalar yürütüyorum. Gömülü yazılım geliştirme, mikrodenetleyiciler (Arduino, ESP32), devre tasarımı ve sensör tabanlı telemetri sistemleri üzerinde pratik deneyime sahibim.
+      </p>
+    </section>
+
+    <!-- Eğitim Bilgileri -->
+    <section class="card">
+      <h2>Eğitim</h2>
+      <div class="timeline-item">
+        <div class="item-header">
+          <h3>Burdur Mehmet Akif Ersoy Üniversitesi</h3>
+          <span class="date">2025 - Devam Ediyor</span>
+        </div>
+        <p class="sub">Teknik Bilimler MYO - Otonom Sistemler Teknikerliği (2. Sınıf)</p>
+      </div>
+      <div class="timeline-item">
+        <div class="item-header">
+          <h3>Özel Havajet Mesleki ve Teknik Anadolu Lisesi</h3>
+          <span class="date">Mezun</span>
+        </div>
+        <p class="sub">Uçak Bakım (Gövde - Motor)</p>
+      </div>
+    </section>
+
+    <!-- Yetenekler -->
+    <section class="card">
+      <h2>Teknik Beceriler</h2>
+      <div class="badge-grid">
+        <span class="badge">Arduino & ESP32</span>
+        <span class="badge">C / C++</span>
+        <span class="badge">Sensör & Telemetri</span>
+        <span class="badge">UART / I2C / Seri İletişim</span>
+        <span class="badge">SolidWorks & AutoCAD</span>
+        <span class="badge">Proteus & Tinkercad</span>
+        <span class="badge">PCB Baskı Devre & Lehimleme</span>
+        <span class="badge">HTML5 / CSS3 / JavaScript</span>
+      </div>
+    </section>
+
+    <!-- Projeler -->
+    <section class="card">
+      <h2>Öne Çıkan Projeler</h2>
+      
+      <div class="project-box">
+        <div class="item-header">
+          <h3>Otonom Çiftlik & Sensör İzleme Sistemi (TEKNOFEST)</h3>
+          <span class="tag">Gömülü Sistemler</span>
+        </div>
+        <p>Arduino tabanlı sensör ağı ile 5x5 alanda anlık ortam verilerini toplayan ve otomatik sisleme/soğutma yapan akıllı tarım prototipi.</p>
+      </div>
+
+      <div class="project-box">
+        <div class="item-header">
+          <h3>UART Çift Yönlü Veri İletişim Terminali</h3>
+          <span class="tag">Haberleşme</span>
+        </div>
+        <p>İki bağımsız mikrodenetleyici arasında I2C LCD ekran destekli, senkronize seri haberleşme ve veri aktarım mimarisi.</p>
+      </div>
+
+      <div class="project-box">
+        <div class="item-header">
+          <h3>Kişisel CV & Kontrol Paneli Web Sitesi</h3>
+          <span class="tag">Web & Mobil</span>
+        </div>
+        <p>Mobil Programlama dersi kapsamında geliştirilmiş, responsive ve modern arayüz standartlarına uygun portfolyo sayfası.</p>
+      </div>
+    </section>
+
+    <!-- İnteraktif İletişim / Not Kartı -->
+    <section class="card">
+      <h2>Hızlı İletişim Notu</h2>
+      <div class="interactive-form">
+        <input type="text" id="visitorName" placeholder="Adınız">
+        <textarea id="visitorMsg" rows="3" placeholder="Mesajınız..."></textarea>
+        <button id="sendBtn" onclick="submitMessage()">Gönder</button>
+        <p id="feedback" class="feedback-msg"></p>
+      </div>
+    </section>
+
+    <footer>
+      <p>© 2026 Kumsal Şeneken - Mobil Programlama Dersi Vercel Proje Teslimi</p>
+    </footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
